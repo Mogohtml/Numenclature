@@ -1,0 +1,20 @@
+Numenclature/
+├── docker-compose.yml
+├── Dockerfile
+├── poetry.lock
+├── poetry.toml
+├── alembic.ini
+├── app/
+│   ├── __init__.py
+│   ├── main.py
+│   ├── database.py
+│   ├── models.py
+│   ├── schemas.py
+│   ├── crud.py
+│   ├── dependencies.py
+│   └── utils.py
+├── migrations/
+│   ├── versions/
+│   ├── env.py
+│   └── script.py.mako
+└── README.md
